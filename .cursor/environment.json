@@ -1,0 +1,4 @@
+{
+  "name": "RPi Linux kernel (arm64 cross)",
+  "install": "bash .cursor/install.sh"
+}
